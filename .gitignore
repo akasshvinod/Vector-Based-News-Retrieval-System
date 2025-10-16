@@ -1,0 +1,41 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Artifacts folder (precomputed embeddings, FAISS index, processed corpus)
+artifacts/
+*.npy
+*.index
+*.csv
+*.json
+
+# Models folder (trained embeddings)
+models/
+*.model
+*.bin
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# IDE/editor files
+.vscode/
+.idea/
