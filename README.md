@@ -1,6 +1,6 @@
 # Vector-Based News Retrieval System
 
-A **semantic news recommendation system** using **FastText embeddings** and **FAISS** for fast similarity search. Users can input a news headline or query and get the **top 3 most similar news articles** from a large corpus.
+A **semantic news recommendation system** using **FastText embeddings** and **FAISS** for fast similarity search. Users can input a news headline or query and get the **top  most similar news articles** from a large corpus.
 
 ---
 
