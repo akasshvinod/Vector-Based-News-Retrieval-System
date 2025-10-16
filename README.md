@@ -1,4 +1,12 @@
-# Similar News Recommendation System
+# Vector-Based News Retrieval System
 
-A **mini-project** to build a **semantic news recommendation system** using **FastText embeddings** and **FAISS** for efficient similarity search.  
-Users can query a news headline or sentence and get the **top 3 similar news articles** from the corpus via a **Streamlit dashboard**.
+A **semantic news recommendation system** using **FastText embeddings** and **FAISS** for fast similarity search. Users can input a news headline or query and get the **top 3 most similar news articles** from a large corpus.
+
+---
+
+## Features
+- NLP preprocessing: lowercase, tokenization, stopword removal, lemmatization  
+- Word embeddings with FastText  
+- Efficient similarity search using FAISS  
+- Interactive **Streamlit dashboard** for real-time queries  
+- Handles large datasets (200K+ documents) with <1s query time  
